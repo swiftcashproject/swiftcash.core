@@ -91,9 +91,9 @@ Total initial supply of **`330,000,000 SWIFT`**, allocated as follows:
 - **`~32,000,000 SWIFT`** — For the deprecated wrapper (`wSWIFT`) (claimable via a non-custodial, ownerless contract).
 - **`~16,000,000 SWIFT`** — For establishing protocol-level liquidity pools in a non-custodial, ownerless contract.
 
-### Mainnet Contract on the BNB Smart Chain
+### Official Contract Addresses Deployed
 
-`[TBA]`
+BNB Chain: `0x7E6FdC9261CF2439700a84E4E5D833cC8AB1D0a2`
 
 ## Development
 
