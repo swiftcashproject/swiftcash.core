@@ -93,7 +93,7 @@ Total initial supply of **`330,000,000 SWIFT`**, allocated as follows:
 
 ### Official Contract Address
 
-`BNB Chain` : `0x7E6FdC9261CF2439700a84E4E5D833cC8AB1D0a2`
+`BNB Chain` : `0x5549Ed1E008fEd5D7F242C60b524509E74DDA5EC`
 
 ## Development
 
@@ -101,4 +101,4 @@ The contract can be compiled and tested using [Remix](https://remix.ethereum.org
 
 ## License
 
-`MIT`
+`MIT` - See [LICENSE](LICENSE) for details.
